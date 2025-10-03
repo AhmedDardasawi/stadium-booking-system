@@ -1,0 +1,6 @@
+{
+    "workbench.view.alwaysShowHeaderActions": true,
+    "AICodeCompanion.apiKey": "OpenAI",
+    "AICodeCompanion.modelName": "gpt-4o-mini",
+    "deepscan.enable": true
+}

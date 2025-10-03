@@ -1,0 +1,252 @@
+/* Booking Page Styles */
+
+.stadium-info-card {
+    position: sticky;
+    top: 20px;
+}
+
+.stadium-info-card .card-img-top {
+    border-bottom: 1px solid #dee2e6;
+}
+
+.stadium-details .detail-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.amenities-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+.sport-selection .sport-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.sport-btn {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.sport-btn.active {
+    background-color: #0d6efd;
+    color: white;
+    border-color: #0d6efd;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.calendar-day {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 0.5rem;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+.calendar-day:hover {
+    background-color: #f8f9fa;
+    border-color: #0d6efd;
+}
+
+.calendar-day.selected {
+    background-color: #0d6efd;
+    color: white;
+    border-color: #0d6efd;
+}
+
+.calendar-day.active {
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+}
+
+.day-name {
+    font-size: 0.75rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+}
+
+.day-number {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.hijri-date {
+    font-size: 0.625rem;
+}
+
+.time-slots {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 0.5rem;
+    margin-top: 1rem;
+    min-height: 100px;
+}
+
+.time-slot {
+    padding: 0.75rem;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+.time-slot.available:hover {
+    background-color: #e3f2fd;
+    border-color: #0d6efd;
+}
+
+.time-slot.available.selected {
+    background-color: #0d6efd;
+    color: white;
+    border-color: #0d6efd;
+}
+
+.time-slot.booked {
+    background-color: #f8f9fa;
+    color: #6c757d;
+    cursor: not-allowed;
+}
+
+.duration-selection .duration-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.duration-btn {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.duration-btn.active {
+    background-color: #6c757d;
+    color: white;
+    border-color: #6c757d;
+}
+
+.booking-summary {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #dee2e6;
+}
+
+.summary-details p {
+    margin-bottom: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+#booking-form {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #dee2e6;
+}
+
+.payment-info {
+    background-color: #e7f3ff;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #b3d9ff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .calendar-grid {
+        grid-template-columns: repeat(7, 1fr);
+    }
+
+    .time-slots {
+        grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    }
+
+    .sport-buttons,
+    .duration-buttons {
+        flex-direction: column;
+    }
+
+    .sport-btn,
+    .duration-btn {
+        margin-bottom: 0.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .calendar-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0.25rem;
+    }
+
+    .calendar-day {
+        padding: 0.75rem 0.25rem;
+    }
+
+    .day-name {
+        font-size: 0.625rem;
+    }
+
+    .day-number {
+        font-size: 1rem;
+    }
+
+    .time-slots {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .time-slot {
+        padding: 0.5rem;
+        font-size: 0.875rem;
+    }
+}
+
+/* Loading States */
+.time-slots .spinner-border {
+    width: 2rem;
+    height: 2rem;
+}
+
+/* Animation */
+.calendar-day,
+.time-slot,
+.sport-btn,
+.duration-btn {
+    transform: translateY(0);
+    transition: all 0.3s ease;
+}
+
+.calendar-day:hover,
+.time-slot.available:hover,
+.sport-btn:hover,
+.duration-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Focus States */
+.sport-btn:focus,
+.duration-btn:focus,
+.time-slot:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+}

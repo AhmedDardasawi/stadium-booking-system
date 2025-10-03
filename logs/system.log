@@ -1,0 +1,55 @@
+[2025-10-02 08:28:45] [INFO] System initialized - IP: ::1 - User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+[2025-10-02 08:28:45] [INFO] Failed to load settings from database: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'setting_key' in 'field list'
+[2025-10-02 08:28:45] [INFO] Environment configuration completed successfully
+[2025-10-02 08:28:45] [INFO] App: نظام حجز الملاعب v1.0.0
+[2025-10-02 08:28:45] [INFO] PHP: 8.2.12
+[2025-10-02 08:28:45] [INFO] Database: stadium_booking on localhost
+[2025-10-02 08:30:28] [INFO] System initialized - IP: ::1 - User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+[2025-10-02 08:30:28] [INFO] Failed to load settings from database: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'setting_key' in 'field list'
+[2025-10-02 08:30:28] [INFO] Environment configuration completed successfully
+[2025-10-02 08:30:28] [INFO] App: نظام حجز الملاعب v1.0.0
+[2025-10-02 08:30:28] [INFO] PHP: 8.2.12
+[2025-10-02 08:30:28] [INFO] Database: stadium_booking on localhost
+[2025-10-02 08:30:29] [INFO] System initialized - IP: ::1 - User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+[2025-10-02 08:30:29] [INFO] Failed to load settings from database: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'setting_key' in 'field list'
+[2025-10-02 08:30:29] [INFO] Environment configuration completed successfully
+[2025-10-02 08:30:29] [INFO] App: نظام حجز الملاعب v1.0.0
+[2025-10-02 08:30:29] [INFO] PHP: 8.2.12
+[2025-10-02 08:30:29] [INFO] Database: stadium_booking on localhost
+[2025-10-02 08:30:30] [INFO] System initialized - IP: ::1 - User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+[2025-10-02 08:30:30] [INFO] Failed to load settings from database: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'setting_key' in 'field list'
+[2025-10-02 08:30:30] [INFO] Environment configuration completed successfully
+[2025-10-02 08:30:30] [INFO] App: نظام حجز الملاعب v1.0.0
+[2025-10-02 08:30:30] [INFO] PHP: 8.2.12
+[2025-10-02 08:30:30] [INFO] Database: stadium_booking on localhost
+[2025-10-02 08:30:39] [INFO] System initialized - IP: ::1 - User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+[2025-10-02 08:30:39] [INFO] Failed to load settings from database: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'setting_key' in 'field list'
+[2025-10-02 08:30:39] [INFO] Environment configuration completed successfully
+[2025-10-02 08:30:39] [INFO] App: نظام حجز الملاعب v1.0.0
+[2025-10-02 08:30:39] [INFO] PHP: 8.2.12
+[2025-10-02 08:30:39] [INFO] Database: stadium_booking on localhost
+[2025-10-02 08:30:54] [INFO] System initialized - IP: ::1 - User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+[2025-10-02 08:30:54] [INFO] Failed to load settings from database: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'setting_key' in 'field list'
+[2025-10-02 08:30:54] [INFO] Environment configuration completed successfully
+[2025-10-02 08:30:54] [INFO] App: نظام حجز الملاعب v1.0.0
+[2025-10-02 08:30:54] [INFO] PHP: 8.2.12
+[2025-10-02 08:30:54] [INFO] Database: stadium_booking on localhost
+[2025-10-02 08:30:55] [INFO] System initialized - IP: ::1 - User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+[2025-10-02 08:30:55] [INFO] Failed to load settings from database: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'setting_key' in 'field list'
+[2025-10-02 08:30:55] [INFO] Environment configuration completed successfully
+[2025-10-02 08:30:55] [INFO] App: نظام حجز الملاعب v1.0.0
+[2025-10-02 08:30:55] [INFO] PHP: 8.2.12
+[2025-10-02 08:30:55] [INFO] Database: stadium_booking on localhost
+[2025-10-02 08:30:58] [INFO] System initialized - IP: ::1 - User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+[2025-10-02 08:30:58] [INFO] Failed to load settings from database: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'setting_key' in 'field list'
+[2025-10-02 08:30:58] [INFO] Environment configuration completed successfully
+[2025-10-02 08:30:58] [INFO] App: نظام حجز الملاعب v1.0.0
+[2025-10-02 08:30:58] [INFO] PHP: 8.2.12
+[2025-10-02 08:30:58] [INFO] Database: stadium_booking on localhost
+[2025-10-02 08:31:02] [INFO] System initialized - IP: ::1 - User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+[2025-10-02 08:31:02] [INFO] Failed to load settings from database: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'setting_key' in 'field list'
+[2025-10-02 08:31:02] [INFO] Environment configuration completed successfully
+[2025-10-02 08:31:02] [INFO] App: نظام حجز الملاعب v1.0.0
+[2025-10-02 08:31:02] [INFO] PHP: 8.2.12
+[2025-10-02 08:31:02] [INFO] Database: stadium_booking on localhost
+[2025-10-02 08:38:54] [INFO] System initialized - IP: ::1 - User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36

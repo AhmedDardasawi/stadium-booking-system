@@ -1,0 +1,411 @@
+[01-Oct-2025 16:41:46 Asia/Riyadh] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 2
+[01-Oct-2025 16:41:46 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 37
+[01-Oct-2025 16:41:57 Asia/Riyadh] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 2
+[01-Oct-2025 16:41:57 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 37
+[01-Oct-2025 16:42:01 Asia/Riyadh] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 2
+[01-Oct-2025 16:42:01 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 37
+[01-Oct-2025 16:42:21 Asia/Riyadh] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 2
+[01-Oct-2025 16:42:21 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 37
+[01-Oct-2025 16:42:21 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 99
+[01-Oct-2025 16:42:21 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 102
+[01-Oct-2025 16:42:21 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 103
+[01-Oct-2025 16:42:21 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 105
+[01-Oct-2025 16:42:21 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 109
+[01-Oct-2025 16:42:21 Asia/Riyadh] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\profile.php on line 109
+[01-Oct-2025 16:42:21 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 123
+[01-Oct-2025 16:42:21 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 189
+[01-Oct-2025 16:42:21 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 193
+[01-Oct-2025 16:42:21 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 201
+[01-Oct-2025 16:42:54 Asia/Riyadh] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 2
+[01-Oct-2025 16:42:54 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 37
+[01-Oct-2025 16:43:05 Asia/Riyadh] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 2
+[01-Oct-2025 16:43:05 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 37
+[01-Oct-2025 16:44:27 Asia/Riyadh] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 2
+[01-Oct-2025 16:44:27 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 37
+[01-Oct-2025 16:44:57 Asia/Riyadh] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 2
+[01-Oct-2025 16:44:57 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 37
+[01-Oct-2025 16:45:19 Asia/Riyadh] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 2
+[01-Oct-2025 16:45:19 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 37
+[01-Oct-2025 16:48:29 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 5
+[01-Oct-2025 16:48:29 Asia/Riyadh] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 6
+[01-Oct-2025 16:48:29 Asia/Riyadh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 52
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 5
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 6
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 52
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 99
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 102
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 103
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 105
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 109
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\profile.php on line 109
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 123
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 189
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 193
+[01-Oct-2025 16:48:55 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 201
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 5
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 6
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 52
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 99
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 102
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 103
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 105
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 109
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\profile.php on line 109
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 123
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 189
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 193
+[01-Oct-2025 16:59:00 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\stadium-booking-system\profile.php on line 201
+[01-Oct-2025 16:59:08 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 5
+[01-Oct-2025 16:59:08 Asia/Riyadh] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 6
+[01-Oct-2025 16:59:08 Asia/Riyadh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 52
+[01-Oct-2025 16:59:21 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 5
+[01-Oct-2025 16:59:21 Asia/Riyadh] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 6
+[01-Oct-2025 16:59:21 Asia/Riyadh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 52
+[01-Oct-2025 17:00:33 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 5
+[01-Oct-2025 17:00:33 Asia/Riyadh] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 6
+[01-Oct-2025 17:00:33 Asia/Riyadh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 52
+[01-Oct-2025 17:01:05 Asia/Riyadh] PHP Warning:  Undefined array key "user_name" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 5
+[01-Oct-2025 17:01:05 Asia/Riyadh] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 6
+[01-Oct-2025 17:01:05 Asia/Riyadh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\includes\header.php on line 52
+[01-Oct-2025 18:06:22 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 63
+[01-Oct-2025 18:06:22 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 63
+[01-Oct-2025 18:07:18 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 63
+[01-Oct-2025 18:07:18 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 63
+[01-Oct-2025 18:35:23 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\bookings.php on line 42
+[01-Oct-2025 18:35:23 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\bookings.php on line 42
+[01-Oct-2025 18:37:52 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\stadiums.php on line 89
+[01-Oct-2025 18:37:52 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\stadiums.php on line 89
+[01-Oct-2025 18:42:14 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 63
+[01-Oct-2025 18:42:14 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 63
+[01-Oct-2025 18:44:03 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 63
+[01-Oct-2025 18:44:03 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 63
+[01-Oct-2025 18:44:05 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 63
+[01-Oct-2025 18:44:05 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 63
+[01-Oct-2025 18:44:06 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 63
+[01-Oct-2025 18:44:06 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 63
+[01-Oct-2025 18:46:07 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 111
+[01-Oct-2025 18:46:07 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 111
+[01-Oct-2025 18:46:37 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\bookings.php on line 42
+[01-Oct-2025 18:46:37 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\bookings.php on line 42
+[01-Oct-2025 18:46:40 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 111
+[01-Oct-2025 18:46:40 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 111
+[01-Oct-2025 18:47:47 Asia/Riyadh] PHP Warning:  require_once(../includes/database.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 5
+[01-Oct-2025 18:47:47 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Failed opening required '../includes/database.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php:5
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 5
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  file_put_contents(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 8
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 10
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 10
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 117
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 117
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  Undefined variable $stats in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 146
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 146
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  Undefined variable $stats in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 163
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 163
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  Undefined variable $stats in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 180
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 180
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  Undefined variable $stats in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 197
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 197
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 197
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  Undefined variable $stats in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 214
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 214
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  Undefined variable $stats in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 231
+[01-Oct-2025 18:47:57 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 231
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  file_put_contents(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 10
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 12
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 12
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 119
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 119
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  Undefined variable $stats in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 148
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 148
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  Undefined variable $stats in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 165
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 165
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  Undefined variable $stats in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 182
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 182
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  Undefined variable $stats in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 199
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 199
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 199
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  Undefined variable $stats in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 216
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 216
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  Undefined variable $stats in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 233
+[01-Oct-2025 18:48:19 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 233
+[01-Oct-2025 18:48:30 Asia/Riyadh] PHP Warning:  file_put_contents(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 10
+[01-Oct-2025 18:48:30 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 12
+[01-Oct-2025 18:48:30 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 12
+[01-Oct-2025 18:48:30 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 119
+[01-Oct-2025 18:48:30 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 119
+[01-Oct-2025 18:48:51 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 111
+[01-Oct-2025 18:48:51 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 111
+[01-Oct-2025 18:53:51 Asia/Riyadh] PHP Warning:  include(includes/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 111
+[01-Oct-2025 18:53:51 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\index.php on line 111
+[02-Oct-2025 05:28:28 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::getCurrentUser() in C:\xampp\htdocs\stadium-booking-system\admin\dashboard.php:218
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\admin\dashboard.php on line 218
+[02-Oct-2025 06:27:28 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::getCurrentUser() in C:\xampp\htdocs\stadium-booking-system\admin\dashboard.php:218
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\admin\dashboard.php on line 218
+[02-Oct-2025 06:30:36 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::getCurrentUser() in C:\xampp\htdocs\stadium-booking-system\includes\sidebar.php:86
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\admin\dashboard.php(168): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\includes\sidebar.php on line 86
+[02-Oct-2025 06:30:59 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::getCurrentUser() in C:\xampp\htdocs\stadium-booking-system\includes\sidebar.php:86
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\admin\dashboard.php(168): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\includes\sidebar.php on line 86
+[02-Oct-2025 06:31:01 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::getCurrentUser() in C:\xampp\htdocs\stadium-booking-system\includes\sidebar.php:86
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\admin\dashboard.php(168): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\includes\sidebar.php on line 86
+[02-Oct-2025 07:53:30 Asia/Riyadh] Connection error: SQLSTATE[HY000] [1049] Unknown database 'stadium_booking'
+[02-Oct-2025 07:54:42 Asia/Riyadh] Connection error: SQLSTATE[HY000] [1049] Unknown database 'stadium_booking'
+[02-Oct-2025 07:54:44 Asia/Riyadh] Connection error: SQLSTATE[HY000] [1049] Unknown database 'stadium_booking'
+[02-Oct-2025 08:18:27 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:13
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(44): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\index.php(3): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 13
+[02-Oct-2025 08:19:00 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:13
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(44): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\index.php(3): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 13
+[02-Oct-2025 08:28:45 Asia/Riyadh] PHP Fatal error:  Cannot redeclare getClientIP() (previously declared in C:\xampp\htdocs\stadium-booking-system\config\environment.php:241) in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 557
+[02-Oct-2025 08:30:28 Asia/Riyadh] PHP Fatal error:  Cannot redeclare getClientIP() (previously declared in C:\xampp\htdocs\stadium-booking-system\config\environment.php:241) in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 557
+[02-Oct-2025 08:30:29 Asia/Riyadh] PHP Fatal error:  Cannot redeclare getClientIP() (previously declared in C:\xampp\htdocs\stadium-booking-system\config\environment.php:241) in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 557
+[02-Oct-2025 08:30:30 Asia/Riyadh] PHP Fatal error:  Cannot redeclare getClientIP() (previously declared in C:\xampp\htdocs\stadium-booking-system\config\environment.php:241) in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 557
+[02-Oct-2025 08:30:39 Asia/Riyadh] PHP Fatal error:  Cannot redeclare getClientIP() (previously declared in C:\xampp\htdocs\stadium-booking-system\config\environment.php:241) in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 557
+[02-Oct-2025 08:30:54 Asia/Riyadh] PHP Fatal error:  Cannot redeclare getClientIP() (previously declared in C:\xampp\htdocs\stadium-booking-system\config\environment.php:241) in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 482
+[02-Oct-2025 08:30:55 Asia/Riyadh] PHP Fatal error:  Cannot redeclare getClientIP() (previously declared in C:\xampp\htdocs\stadium-booking-system\config\environment.php:241) in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 482
+[02-Oct-2025 08:30:58 Asia/Riyadh] PHP Fatal error:  Cannot redeclare getClientIP() (previously declared in C:\xampp\htdocs\stadium-booking-system\config\environment.php:241) in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 482
+[02-Oct-2025 08:31:02 Asia/Riyadh] PHP Parse error:  syntax error, unexpected variable "$alertClass" in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 68
+[02-Oct-2025 08:38:54 Asia/Riyadh] PHP Warning:  Undefined global variable $db in C:\xampp\htdocs\stadium-booking-system\config\environment.php on line 159
+[02-Oct-2025 08:38:54 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\xampp\htdocs\stadium-booking-system\config\environment.php:160
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\environment.php(262): checkDatabaseConnection()
+#1 C:\xampp\htdocs\stadium-booking-system\index.php(2): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\environment.php on line 160
+[02-Oct-2025 08:41:59 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Class "HelperFunctions" not found in C:\xampp\htdocs\stadium-booking-system\profile.php:165
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\profile.php on line 165
+[02-Oct-2025 08:43:40 Asia/Riyadh] PHP Fatal error:  Unparenthesized `a ? b : c ? d : e` is not supported. Use either `(a ? b : c) ? d : e` or `a ? b : (c ? d : e)` in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 68
+[02-Oct-2025 08:43:45 Asia/Riyadh] PHP Fatal error:  Unparenthesized `a ? b : c ? d : e` is not supported. Use either `(a ? b : c) ? d : e` or `a ? b : (c ? d : e)` in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 68
+[02-Oct-2025 08:51:52 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::getCurrentUser() in C:\xampp\htdocs\stadium-booking-system\admin\dashboard.php:218
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\admin\dashboard.php on line 218
+[02-Oct-2025 08:58:26 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::getCurrentUser() in C:\xampp\htdocs\stadium-booking-system\admin\dashboard.php:218
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\admin\dashboard.php on line 218
+[02-Oct-2025 09:21:41 Asia/Riyadh] PHP Warning:  include(header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 106
+[02-Oct-2025 09:21:41 Asia/Riyadh] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 106
+[02-Oct-2025 09:21:41 Asia/Riyadh] PHP Warning:  include(sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 109
+[02-Oct-2025 09:21:41 Asia/Riyadh] PHP Warning:  include(): Failed opening 'sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 109
+[02-Oct-2025 09:23:22 Asia/Riyadh] PHP Warning:  include(header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 171
+[02-Oct-2025 09:23:22 Asia/Riyadh] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 171
+[02-Oct-2025 09:23:22 Asia/Riyadh] PHP Warning:  include(sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 174
+[02-Oct-2025 09:23:22 Asia/Riyadh] PHP Warning:  include(): Failed opening 'sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 174
+[02-Oct-2025 09:24:54 Asia/Riyadh] PHP Warning:  include(header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 171
+[02-Oct-2025 09:24:54 Asia/Riyadh] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 171
+[02-Oct-2025 09:24:54 Asia/Riyadh] PHP Warning:  include(sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 174
+[02-Oct-2025 09:24:54 Asia/Riyadh] PHP Warning:  include(): Failed opening 'sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 174
+[02-Oct-2025 09:25:07 Asia/Riyadh] PHP Warning:  include(header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 171
+[02-Oct-2025 09:25:07 Asia/Riyadh] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 171
+[02-Oct-2025 09:25:07 Asia/Riyadh] PHP Warning:  include(sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 174
+[02-Oct-2025 09:25:07 Asia/Riyadh] PHP Warning:  include(): Failed opening 'sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 174
+[02-Oct-2025 10:14:05 Asia/Riyadh] PHP Warning:  include(includes/f): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 10:14:05 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/f' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 10:18:03 Asia/Riyadh] PHP Warning:  include(includes/f): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 10:18:03 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/f' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 10:18:06 Asia/Riyadh] PHP Warning:  include(includes/f): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 10:18:06 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/f' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 10:29:34 Asia/Riyadh] PHP Warning:  include(includes/f): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 10:29:34 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/f' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 10:59:51 Asia/Riyadh] PHP Warning:  include(includes/f): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 10:59:51 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/f' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 12:44:03 Asia/Riyadh] PHP Warning:  include(includes/f): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 12:44:03 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/f' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 12:46:09 Asia/Riyadh] PHP Warning:  include(includes/f): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 12:46:09 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/f' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 12:46:14 Asia/Riyadh] PHP Warning:  include(includes/f): Failed to open stream: No such file or directory in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[02-Oct-2025 12:46:14 Asia/Riyadh] PHP Warning:  include(): Failed opening 'includes/f' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\stadium-booking-system\admin\users.php on line 214
+[03-Oct-2025 03:23:15 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\booking.php(3): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:29:01 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\booking.php(3): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:29:07 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\booking.php(3): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:30:50 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\booking.php(3): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:30:56 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\index.php(4): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:31:00 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\booking.php(3): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:31:07 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\admin\index.php(3): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:32:24 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\admin\index.php(3): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:32:25 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\admin\index.php(3): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:32:26 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\admin\index.php(3): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:32:31 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\index.php(4): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:32:32 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\index.php(4): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:32:33 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\index.php(4): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:33:09 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\index.php(4): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:33:11 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\index.php(4): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:33:11 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\index.php(4): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 03:33:13 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in C:\xampp\htdocs\stadium-booking-system\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\config\database.php(33): Database->__construct()
+#1 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\stadium-booking-system\index.php(4): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 10
+[03-Oct-2025 05:05:42 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 24
+[03-Oct-2025 05:05:42 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 25
+[03-Oct-2025 05:05:42 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 26
+[03-Oct-2025 05:05:42 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 27
+[03-Oct-2025 05:05:42 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 28
+[03-Oct-2025 05:05:42 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 29
+[03-Oct-2025 05:05:42 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 30
+[03-Oct-2025 05:05:42 Asia/Riyadh] PHP Deprecated:  DateTime::__construct(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 10
+[03-Oct-2025 05:51:53 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 24
+[03-Oct-2025 05:51:53 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 25
+[03-Oct-2025 05:51:53 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 26
+[03-Oct-2025 05:51:53 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 27
+[03-Oct-2025 05:51:53 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 28
+[03-Oct-2025 05:51:53 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 29
+[03-Oct-2025 05:51:53 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 30
+[03-Oct-2025 05:51:53 Asia/Riyadh] PHP Deprecated:  DateTime::__construct(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 10
+[03-Oct-2025 05:52:02 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 24
+[03-Oct-2025 05:52:02 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 25
+[03-Oct-2025 05:52:02 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 26
+[03-Oct-2025 05:52:02 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 27
+[03-Oct-2025 05:52:02 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 28
+[03-Oct-2025 05:52:02 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 29
+[03-Oct-2025 05:52:02 Asia/Riyadh] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\stadium-booking-system\api\bookings.php on line 30
+[03-Oct-2025 05:52:02 Asia/Riyadh] PHP Deprecated:  DateTime::__construct(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 10
+[03-Oct-2025 05:57:20 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to undefined method Database::getInstance() in C:\xampp\htdocs\stadium-booking-system\classes\Booking.php:8
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\api\bookings.php(52): Booking->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\classes\Booking.php on line 8
+[03-Oct-2025 05:58:19 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to undefined method Database::getInstance() in C:\xampp\htdocs\stadium-booking-system\classes\Booking.php:8
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\api\bookings.php(52): Booking->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\classes\Booking.php on line 8
+[03-Oct-2025 05:58:35 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to undefined method Database::getInstance() in C:\xampp\htdocs\stadium-booking-system\classes\Booking.php:8
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\api\bookings.php(52): Booking->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\classes\Booking.php on line 8
+[03-Oct-2025 06:07:03 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to undefined method Database::getInstance() in C:\xampp\htdocs\stadium-booking-system\classes\Booking.php:8
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\api\bookings.php(52): Booking->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\classes\Booking.php on line 8
+[03-Oct-2025 06:08:22 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to undefined method Database::getInstance() in C:\xampp\htdocs\stadium-booking-system\classes\Booking.php:8
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\api\bookings.php(52): Booking->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\classes\Booking.php on line 8
