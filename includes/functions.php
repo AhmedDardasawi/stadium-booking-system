@@ -553,3 +553,21 @@ function verifyCSRFToken($token) {
     return isset($_SESSION['csrf_token']) && 
            hash_equals($_SESSION['csrf_token'], $token);
 }
+
+// --- CSRF helpers inserted by assistant ---
+function generateCsrfToken() {
+    if (session_status() !== PHP_SESSION_ACTIVE) session_start();
+    $key = bin2hex(random_bytes(16));
+    $_SESSION['csrf_token'] = $key;
+    $_SESSION['csrf_token_time'] = time();
+    return $key;
+}
+
+function verifyCsrfToken($token, $max_age_seconds = 3600) {
+    if (session_status() !== PHP_SESSION_ACTIVE) session_start();
+    if (empty($token) || empty($_SESSION['csrf_token'])) return false;
+    if (!hash_equals($_SESSION['csrf_token'], $token)) return false;
+    if (!empty($_SESSION['csrf_token_time']) && (time() - $_SESSION['csrf_token_time'] > $max_age_seconds)) return false;
+    return true;
+}
+

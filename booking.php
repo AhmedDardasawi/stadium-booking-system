@@ -51,6 +51,9 @@ try {
 } catch(PDOException $e) {
     $error = "حدث خطأ في جلب البيانات";
 }
+
+// توليد توكن CSRF للصفحة
+$csrf_token = generateCsrfToken();
 ?>
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
@@ -171,6 +174,9 @@ try {
 
                             <!-- نموذج الحجز -->
                             <form id="booking-form" style="display: none;">
+                                <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars($csrf_token); ?>">
+                                <input type="hidden" name="stadium_id" value="<?php echo (int)$stadiumId; ?>">
+
                                 <div class="mb-3">
                                     <label class="form-label">ملاحظات إضافية (اختياري)</label>
                                     <textarea class="form-control" name="customer_notes" rows="3" placeholder="أي ملاحظات أو متطلبات خاصة..."></textarea>

@@ -1,0 +1,13 @@
+{
+    "name": "vendor/stadium-booking-system",
+    "description": "Stadium Booking System",
+    "type": "project",
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "": "classes/"
+        }
+    }
+}
