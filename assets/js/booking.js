@@ -1,95 +1,272 @@
-// assets/js/booking.js
-async function initBookingSystem(stadiumData) {
-    // عناصر
-    const bookingForm = document.getElementById('booking-form');
-    const summary = document.getElementById('booking-summary');
-    const slotsContainer = document.getElementById('time-slots');
+class BookingWizard {
+    constructor(stadiumData) {
+        this.stadium = stadiumData;
+        this.currentStep = 1;
+        this.selectedDate = null;
+        this.selectedTime = null;
+        this.selectedSport = stadiumData.sport_type === 'both' ? 'football' : stadiumData.sport_type;
+        this.duration = 1;
 
-    // عند اختيار تاريخ استعلم عن التوافر
-    document.addEventListener('change', async (e) => {
-        if (e.target && e.target.name === 'booking_date') {
-            const date = e.target.value;
-            const sid = stadiumData.id;
-            await loadSlots(sid, date);
+        this.init();
+    }
+
+    init() {
+        this.setupEventListeners();
+        this.updateProgress();
+        this.updateEstimatedAmount();
+        this.updateRightPanel();
+    }
+
+    setupEventListeners() {
+        // Sport buttons
+        document.querySelectorAll('.sport-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.sport-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                this.selectedSport = btn.dataset.sport;
+                document.getElementById('selected_sport').value = this.selectedSport;
+            });
+        });
+
+        // Date change
+        const bookingDateInput = document.getElementById('booking_date');
+        bookingDateInput.addEventListener('change', () => {
+            this.selectedDate = bookingDateInput.value;
+            this.loadAvailableTimes(this.selectedDate);
+        });
+
+        // Time change
+        const startTimeSelect = document.getElementById('start_time');
+        startTimeSelect.addEventListener('change', () => {
+            this.selectedTime = startTimeSelect.value;
+            document.getElementById('selected_time').value = this.selectedTime;
+            this.updateEndTime();
+        });
+
+        // Duration change
+        const durationSelect = document.getElementById('duration');
+        durationSelect.addEventListener('change', () => {
+            this.duration = parseFloat(durationSelect.value);
+            document.getElementById('selected_duration').value = this.duration;
+            this.updateEndTime();
+            this.updateEstimatedAmount();
+        });
+
+        // Booking form submission
+        const bookingForm = document.getElementById('booking-form');
+        if (bookingForm) {
+            bookingForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                this.submitBookingForm();
+            });
         }
-    });
+    }
 
-    // submit form
-    if (bookingForm) {
-        bookingForm.addEventListener('submit', async (ev) => {
-            ev.preventDefault();
-            const formData = new FormData(bookingForm);
-            try {
-                const res = await fetch('process_booking.php', { method: 'POST', body: formData });
-                const data = await res.json();
-                if (data.status === 'success') {
-                    alert('تم إنشاء الحجز! رقم: ' + data.booking_id);
-                    window.location.reload();
-                } else {
-                    alert('خطأ: ' + data.message);
-                }
-            } catch (err) {
-                alert('حدث خطأ في الاتصال');
+    loadAvailableTimes(date) {
+        const startTimeSelect = document.getElementById('start_time');
+        const timeLoading = document.getElementById('time-loading');
+
+        startTimeSelect.innerHTML = '<option value="">اختر الوقت</option>';
+        timeLoading.classList.remove('d-none');
+
+        fetch(`api/bookings.php?availability=1&stadium_id=${this.stadium.id}&date=${date}`)
+            .then(response => response.json())
+            .then(data => {
+                timeLoading.classList.add('d-none');
+                data.forEach(slot => {
+                    if (slot.available) {
+                        const option = document.createElement('option');
+                        option.value = slot.time;
+                        option.textContent = slot.time;
+                        startTimeSelect.appendChild(option);
+                    }
+                });
+            })
+            .catch(() => {
+                timeLoading.classList.add('d-none');
+                startTimeSelect.innerHTML = '<option value="">خطأ في تحميل الأوقات</option>';
+            });
+    }
+
+    updateEndTime() {
+        if (this.selectedTime && this.duration) {
+            const [hours, minutes] = this.selectedTime.split(':').map(Number);
+            const totalMinutes = hours * 60 + minutes + this.duration * 60;
+            const endHours = Math.floor(totalMinutes / 60);
+            const endMinutes = totalMinutes % 60;
+            const endTime = `${endHours.toString().padStart(2, '0')}:${endMinutes.toString().padStart(2, '0')}`;
+            document.getElementById('calculated_end_time').value = endTime;
+        }
+    }
+
+    updateEstimatedAmount() {
+        const amount = this.stadium.price_per_hour * this.duration;
+        document.getElementById('estimated-amount').textContent = amount.toFixed(2);
+        document.getElementById('calculated_amount').value = amount.toFixed(2);
+        document.getElementById('total_amount_display').value = amount.toFixed(2);
+        document.getElementById('total_amount').value = amount.toFixed(2);
+    }
+
+    nextStep() {
+        if (this.validateStep(this.currentStep)) {
+            this.currentStep++;
+            this.showStep(this.currentStep);
+            this.updateProgress();
+            this.updateRightPanel();
+            if (this.currentStep === 3) {
+                this.showSummary();
             }
+        }
+    }
+
+    prevStep() {
+        if (this.currentStep > 1) {
+            this.currentStep--;
+            this.showStep(this.currentStep);
+            this.updateProgress();
+            this.updateRightPanel();
+        }
+    }
+
+    showStep(step) {
+        document.querySelectorAll('.wizard-step').forEach(el => el.classList.add('d-none'));
+        const currentStepEl = document.getElementById(`step-${step}`);
+        if (currentStepEl) {
+            currentStepEl.classList.remove('d-none');
+        }
+    }
+
+    updateProgress() {
+        const progressBar = document.getElementById('progress-bar');
+        const progress = (this.currentStep / 3) * 100;
+        progressBar.style.width = `${progress}%`;
+
+        document.querySelectorAll('.step').forEach((el, idx) => {
+            if (idx < this.currentStep) {
+                el.classList.add('active');
+            } else {
+                el.classList.remove('active');
+            }
+        });
+    }
+
+    validateStep(step) {
+        switch (step) {
+            case 1:
+                if (!this.selectedSport) {
+                    alert('يرجى اختيار نوع الرياضة');
+                    return false;
+                }
+                document.getElementById('selected_sport').value = this.selectedSport;
+                return true;
+            case 2:
+                if (!this.selectedDate) {
+                    alert('يرجى اختيار التاريخ');
+                    return false;
+                }
+                if (!this.selectedTime) {
+                    alert('يرجى اختيار وقت البداية');
+                    return false;
+                }
+                document.getElementById('selected_date').value = this.selectedDate;
+                document.getElementById('selected_time').value = this.selectedTime;
+                document.getElementById('selected_duration').value = this.duration;
+                document.getElementById('calculated_amount').value = (this.stadium.price_per_hour * this.duration).toFixed(2);
+                this.updateEndTime();
+                return true;
+            case 3:
+                // Confirmation step, no validation needed here
+                return true;
+            default:
+                return false;
+        }
+    }
+
+    showSummary() {
+        const summaryEl = document.getElementById('booking-summary');
+        const confirmationSummaryEl = document.getElementById('booking-confirmation-summary');
+        const sportName = this.selectedSport === 'football' ? 'كرة قدم' : 'بادل';
+        const totalAmount = (this.stadium.price_per_hour * this.duration).toFixed(2);
+
+        const summaryHTML = `
+            <div class="summary-card p-3 border rounded">
+                <h5>ملخص الحجز</h5>
+                <p><strong>نوع الرياضة:</strong> ${sportName}</p>
+                <p><strong>التاريخ:</strong> ${this.selectedDate}</p>
+                <p><strong>الوقت:</strong> ${this.selectedTime} - ${document.getElementById('calculated_end_time').value}</p>
+                <p><strong>المدة:</strong> ${this.duration} ساعة</p>
+                <p><strong>المبلغ الإجمالي:</strong> ${totalAmount} ر.ع</p>
+            </div>
+        `;
+
+        if (summaryEl) {
+            summaryEl.innerHTML = summaryHTML;
+        }
+
+        if (confirmationSummaryEl) {
+            confirmationSummaryEl.innerHTML = summaryHTML;
+        }
+    }
+
+    updateRightPanel() {
+        const bookingSummary = document.getElementById('booking-summary');
+        const bookingForm = document.getElementById('booking-form');
+        const paymentInfo = document.getElementById('payment-info');
+
+        // Hide all by default
+        if (bookingSummary) bookingSummary.style.display = 'none';
+        if (bookingForm) bookingForm.style.display = 'none';
+        if (paymentInfo) paymentInfo.style.display = 'none';
+
+        // Show based on current step
+        if (this.currentStep === 2) {
+            if (bookingSummary) bookingSummary.style.display = 'block';
+        } else if (this.currentStep === 3) {
+            if (bookingForm) bookingForm.style.display = 'block';
+            if (paymentInfo) paymentInfo.style.display = 'block';
+        }
+    }
+
+    submitBookingForm() {
+        const form = document.getElementById('booking-form');
+        if (!form) return;
+
+        const formData = new FormData(form);
+        formData.append('stadium_id', this.stadium.id);
+        formData.append('sport_type', this.selectedSport);
+        formData.append('booking_date', this.selectedDate);
+        formData.append('start_time', this.selectedTime);
+        formData.append('end_time', document.getElementById('calculated_end_time').value);
+        formData.append('duration', this.duration);
+        formData.append('total_amount', (this.stadium.price_per_hour * this.duration).toFixed(2));
+
+        fetch('api/bookings.php', {
+            method: 'POST',
+            body: formData
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.status === 'success') {
+                alert('تم تأكيد الحجز بنجاح! رقم الحجز: ' + data.booking_id);
+                window.location.href = 'my-bookings.php';
+            } else {
+                alert('خطأ في تأكيد الحجز: ' + (data.message || 'حدث خطأ غير متوقع'));
+            }
+        })
+        .catch(() => {
+            alert('حدث خطأ في الاتصال بالخادم');
         });
     }
 }
 
-async function loadSlots(stadiumId, date) {
-    const container = document.getElementById('time-slots');
-    if (!container) return;
-    container.innerHTML = 'جاري التحميل...';
-    try {
-        const res = await fetch(`api/availability.php?stadium_id=${stadiumId}&date=${date}`);
-        const data = await res.json();
-        container.innerHTML = '';
-        if (data.status === 'success') {
-            data.slots.forEach(s => {
-                const btn = document.createElement('button');
-                btn.type = 'button';
-                btn.className = 'btn m-2 btn-sm';
-                btn.textContent = s.start.substring(0,5) + ' - ' + s.end.substring(0,5);
-                if (!s.available) {
-                    btn.disabled = true; btn.classList.add('btn-outline-secondary');
-                } else {
-                    btn.classList.add('btn-outline-primary');
-                    btn.addEventListener('click', () => selectSlot(s));
-                }
-                container.appendChild(btn);
-            });
-        } else {
-            container.innerHTML = '<div class="text-danger">خطأ في جلب الفتحات</div>';
-        }
-    } catch (e) {
-        container.innerHTML = '<div class="text-danger">خطأ في الخادم</div>';
-    }
+function nextStep() {
+    window.bookingWizard.nextStep();
 }
 
-function selectSlot(slot) {
-    let form = document.getElementById('booking-form');
-    if (!form) return;
-    let startInput = form.querySelector('input[name="start_time"]');
-    if (!startInput) {
-        startInput = document.createElement('input');
-        startInput.type = 'hidden';
-        startInput.name = 'start_time';
-        form.appendChild(startInput);
-    }
-    startInput.value = slot.start.substring(0,5);
+function prevStep() {
+    window.bookingWizard.prevStep();
+}
 
-    let dur = form.querySelector('input[name="duration"]');
-    if (!dur) {
-        dur = document.createElement('input');
-        dur.type = 'hidden';
-        dur.name = 'duration';
-        form.appendChild(dur);
-    }
-    dur.value = 1;
-
-    const summaryBox = document.getElementById('booking-summary');
-    const details = document.getElementById('selected-details');
-    const dateInput = document.querySelector('input[name="booking_date"]');
-    details.innerHTML = `التاريخ: ${dateInput ? dateInput.value : ''} <br> الوقت: ${slot.start.substring(0,5)} - ${slot.end.substring(0,5)}`;
-    summaryBox.style.display = 'block';
-    document.getElementById('booking-form').style.display = 'block';
+function initBookingWizard(stadiumData) {
+    window.bookingWizard = new BookingWizard(stadiumData);
 }

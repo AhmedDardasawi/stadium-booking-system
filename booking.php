@@ -75,16 +75,16 @@ $csrf_token = generateCsrfToken();
             <div class="row">
                 <div class="col-lg-8">
                     <!-- خطوات الحجز -->
-                    <div class="booking-steps mb-5">
-                        <div class="step active">
+                    <div class="booking-steps mb-5 d-flex justify-content-between align-items-center">
+                        <div class="step active" id="progress-step-1">
                             <div class="step-number">1</div>
                             <div class="step-label">اختيار التاريخ والوقت</div>
                         </div>
-                        <div class="step">
+                        <div class="step" id="progress-step-2">
                             <div class="step-number">2</div>
                             <div class="step-label">تأكيد الحجز</div>
                         </div>
-                        <div class="step">
+                        <div class="step" id="progress-step-3">
                             <div class="step-number">3</div>
                             <div class="step-label">الدفع</div>
                         </div>
@@ -135,6 +135,43 @@ $csrf_token = generateCsrfToken();
                             </div>
                         </div>
                     </div>
+
+                    <div id="step-2" class="wizard-step d-none">
+                        <div class="card mb-4">
+                            <div class="card-header">
+                                <h5 class="card-title mb-0">تأكيد الحجز</h5>
+                            </div>
+                            <div class="card-body">
+                                <div id="booking-confirmation-summary" class="mb-3">
+                                    <!-- سيتم ملؤه بملخص الحجز -->
+                                </div>
+                                <div class="d-flex justify-content-between mt-4">
+                                    <button class="btn btn-secondary" onclick="prevStep()">السابق</button>
+                                    <button class="btn btn-primary" onclick="nextStep()">تأكيد الحجز</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="step-3" class="wizard-step d-none">
+                        <div class="card mb-4">
+                            <div class="card-header">
+                                <h5 class="card-title mb-0">الدفع</h5>
+                            </div>
+                            <div class="card-body">
+                                <div id="payment-instructions" class="alert alert-warning">
+                                    <h6>تعليمات الدفع:</h6>
+                                    <p>سيتم إرسال تفاصيل الحجز إلى بريدك الإلكتروني مع معلومات التحويل البنكي</p>
+                                    <p><strong>رقم الحساب:</strong> SA1234567890123456789012</p>
+                                    <p><strong>اسم المستفيد:</strong> نظام حجوزات الملاعب</p>
+                                </div>
+                                <div class="d-flex justify-content-between mt-4">
+                                    <button class="btn btn-secondary" onclick="prevStep()">السابق</button>
+                                    <button class="btn btn-success" onclick="document.getElementById('booking-form').submit()">إنهاء</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- ملخص الحجز -->
@@ -180,6 +217,11 @@ $csrf_token = generateCsrfToken();
                                 <div class="mb-3">
                                     <label class="form-label">ملاحظات إضافية (اختياري)</label>
                                     <textarea class="form-control" name="customer_notes" rows="3" placeholder="أي ملاحظات أو متطلبات خاصة..."></textarea>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="payment_receipt" class="form-label">إرفاق إيصال الدفع (اختياري)</label>
+                                    <input type="file" class="form-control" id="payment_receipt" name="payment_receipt" accept="image/*,application/pdf">
                                 </div>
 
                                 <button type="submit" class="btn btn-success w-100 py-2">
