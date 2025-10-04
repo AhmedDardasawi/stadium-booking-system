@@ -127,7 +127,7 @@ class HelperFunctions {
             $message = $_SESSION['flash_message'];
             unset($_SESSION['flash_message']);
 
-            $alertClass = 'alert-' . ($message['type'] === 'success' ? 'success' : ($message['type'] === 'error' ? 'danger' : ($message['type'] === 'warning' ? 'warning' : ($message['type'] === 'info' ? 'info' : 'info'))));
+            $alertClass = 'alert-' . (($message['type'] === 'success') ? 'success' : (($message['type'] === 'error') ? 'danger' : (($message['type'] === 'warning') ? 'warning' : (($message['type'] === 'info') ? 'info' : 'info'))));
 
             $icon = $message['type'] === 'success' ? 'check-circle' : ($message['type'] === 'error' ? 'exclamation-triangle' : ($message['type'] === 'warning' ? 'exclamation-triangle' : ($message['type'] === 'info' ? 'info-circle' : 'info-circle')));
             
@@ -554,20 +554,23 @@ function verifyCSRFToken($token) {
            hash_equals($_SESSION['csrf_token'], $token);
 }
 
-// --- CSRF helpers inserted by assistant ---
-function generateCsrfToken() {
-    if (session_status() !== PHP_SESSION_ACTIVE) session_start();
-    $key = bin2hex(random_bytes(16));
-    $_SESSION['csrf_token'] = $key;
-    $_SESSION['csrf_token_time'] = time();
-    return $key;
-}
 
-function verifyCsrfToken($token, $max_age_seconds = 3600) {
-    if (session_status() !== PHP_SESSION_ACTIVE) session_start();
-    if (empty($token) || empty($_SESSION['csrf_token'])) return false;
-    if (!hash_equals($_SESSION['csrf_token'], $token)) return false;
-    if (!empty($_SESSION['csrf_token_time']) && (time() - $_SESSION['csrf_token_time'] > $max_age_seconds)) return false;
-    return true;
+// --- CSRF helpers inserted by assistant (wrapped to avoid redeclare) ---
+if (!function_exists('generateCsrfToken')) {
+    function generateCsrfToken() {
+        if (session_status() !== PHP_SESSION_ACTIVE) session_start();
+        $key = bin2hex(random_bytes(16));
+        $_SESSION['csrf_token'] = $key;
+        $_SESSION['csrf_token_time'] = time();
+        return $key;
+    }
 }
-
+if (!function_exists('verifyCsrfToken')) {
+    function verifyCsrfToken($token, $max_age_seconds = 3600) {
+        if (session_status() !== PHP_SESSION_ACTIVE) session_start();
+        if (empty($token) || empty($_SESSION['csrf_token'])) return false;
+        if (!hash_equals($_SESSION['csrf_token'], $token)) return false;
+        if (!empty($_SESSION['csrf_token_time']) && (time() - $_SESSION['csrf_token_time'] > $max_age_seconds)) return false;
+        return true;
+    }
+}

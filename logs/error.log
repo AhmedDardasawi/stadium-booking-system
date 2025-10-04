@@ -409,7 +409,21 @@ Stack trace:
 #0 C:\xampp\htdocs\stadium-booking-system\api\bookings.php(52): Booking->__construct()
 #1 {main}
   thrown in C:\xampp\htdocs\stadium-booking-system\classes\Booking.php on line 8
-[04-Oct-2025 17:54:19 Asia/Riyadh] PHP Fatal error:  Cannot redeclare generateCsrfToken() (previously declared in C:\xampp\htdocs\stadium-booking-system\includes\functions.php:543) in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 563
-[04-Oct-2025 17:55:23 Asia/Riyadh] PHP Fatal error:  Cannot redeclare generateCsrfToken() (previously declared in C:\xampp\htdocs\stadium-booking-system\includes\functions.php:543) in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 563
-[04-Oct-2025 17:55:24 Asia/Riyadh] PHP Fatal error:  Cannot redeclare generateCsrfToken() (previously declared in C:\xampp\htdocs\stadium-booking-system\includes\functions.php:543) in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 563
-[04-Oct-2025 17:55:33 Asia/Riyadh] PHP Fatal error:  Cannot redeclare generateCsrfToken() (previously declared in C:\xampp\htdocs\stadium-booking-system\includes\functions.php:543) in C:\xampp\htdocs\stadium-booking-system\includes\functions.php on line 563
+[04-Oct-2025 18:08:18 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to private Database::__construct() from global scope in C:\xampp\htdocs\stadium-booking-system\config\database.php:34
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once()
+#1 C:\xampp\htdocs\stadium-booking-system\booking.php(3): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 34
+[04-Oct-2025 18:09:47 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to private Database::__construct() from global scope in C:\xampp\htdocs\stadium-booking-system\config\database.php:35
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once()
+#1 C:\xampp\htdocs\stadium-booking-system\stadiums.php(3): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 35
+[04-Oct-2025 18:09:54 Asia/Riyadh] PHP Fatal error:  Uncaught Error: Call to private Database::__construct() from global scope in C:\xampp\htdocs\stadium-booking-system\config\database.php:35
+Stack trace:
+#0 C:\xampp\htdocs\stadium-booking-system\includes\auth.php(2): require_once()
+#1 C:\xampp\htdocs\stadium-booking-system\index.php(4): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\stadium-booking-system\config\database.php on line 35

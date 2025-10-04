@@ -2,8 +2,10 @@
 require_once 'config/environment.php';
 require_once 'includes/auth.php';
 require_once 'includes/functions.php';
+require_once 'includes/functions.php'; // Ensure HelperFunctions class is loaded
 
 $auth = new Auth();
+
 
 // التحقق من تسجيل الدخول
 if (!$auth->isLoggedIn()) {

@@ -1,4 +1,7 @@
 <?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
 // التحقق من وجود بيانات الجلسة بشكل آمن
 $isLoggedIn = isset($_SESSION['user_id']) && !empty($_SESSION['user_id']);
 $userName = $isLoggedIn ? (isset($_SESSION['user_name']) ? $_SESSION['user_name'] : 'مستخدم') : '';

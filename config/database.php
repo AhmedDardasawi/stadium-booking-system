@@ -2,29 +2,35 @@
 require_once __DIR__ . '/constants.php';
 
 class Database {
-    private $host = "localhost";
-    private $db_name = "stadium_booking_system";
-    private $username = "root";
-    private $password = "";
-    public $conn;
+    private static $instance = null;
+    private $conn;
 
-    public function getConnection() {
-        $this->conn = null;
+    private function __construct() {
         try {
             $this->conn = new PDO(
-                "mysql:host=" . $this->host . ";dbname=" . $this->db_name . ";charset=utf8",
-                $this->username, 
-                $this->password
+                "mysql:host=" . DB_HOST . ";dbname=" . DB_NAME . ";charset=utf8",
+                DB_USER,
+                DB_PASS
             );
             $this->conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
         } catch(PDOException $exception) {
             echo "Connection error: " . $exception->getMessage();
+            exit; // Stop execution on connection error
         }
+    }
+
+    public static function getInstance() {
+        if (self::$instance === null) {
+            self::$instance = new Database();
+        }
+        return self::$instance;
+    }
+
+    public function getConnection() {
         return $this->conn;
     }
 }
 
-// إنشاء اتصال عالمي
-$database = new Database();
+$database = Database::getInstance();
 $db = $database->getConnection();
 ?>

@@ -6,7 +6,12 @@ class Auth {
     private $db;
     
     public function __construct() {
-        $this->db = $GLOBALS['db'];
+        $this->db = $GLOBALS['db'] ?? null;
+        if ($this->db === null) {
+            // Initialize the database connection if not already done
+            $database = Database::getInstance();
+            $this->db = $database->getConnection();
+        }
     }
     
     // تسجيل دخول المستخدم

@@ -42,6 +42,34 @@ $start_time = $_POST['start_time'] ?? '';
 $duration = isset($_POST['duration']) ? intval($_POST['duration']) : 1;
 $customer_notes = trim($_POST['customer_notes'] ?? '');
 
+// Handle payment receipt file upload
+$payment_proof_filename = null;
+if (isset($_FILES['payment_receipt']) && $_FILES['payment_receipt']['error'] === UPLOAD_ERR_OK) {
+    $uploadDir = __DIR__ . '/assets/uploads/payments/';
+    if (!is_dir($uploadDir)) {
+        mkdir($uploadDir, 0755, true);
+    }
+    $fileTmpPath = $_FILES['payment_receipt']['tmp_name'];
+    $fileName = basename($_FILES['payment_receipt']['name']);
+    $fileExt = strtolower(pathinfo($fileName, PATHINFO_EXTENSION));
+    $allowedExts = ['jpg', 'jpeg', 'png', 'gif', 'pdf'];
+    if (in_array($fileExt, $allowedExts)) {
+        $newFileName = uniqid('payment_', true) . '.' . $fileExt;
+        $destPath = $uploadDir . $newFileName;
+        if (move_uploaded_file($fileTmpPath, $destPath)) {
+            $payment_proof_filename = $newFileName;
+        } else {
+            http_response_code(500);
+            echo json_encode(['status'=>'error','message'=>'فشل في رفع ملف إيصال الدفع']);
+            exit;
+        }
+    } else {
+        http_response_code(400);
+        echo json_encode(['status'=>'error','message'=>'نوع ملف إيصال الدفع غير مدعوم']);
+        exit;
+    }
+}
+
 // التحقق الأساسي
 if ($stadium_id <= 0 || !$booking_date || !$start_time || !in_array($sport_type, ['football','padel'])) {
     http_response_code(400);
@@ -160,14 +188,15 @@ try {
         ':status'=>'pending',
         ':payment_method'=>'bank_transfer',
         ':payment_status'=>'pending',
-        ':customer_notes'=>$customer_notes
+        ':customer_notes'=>$customer_notes,
+        ':payment_proof'=>$payment_proof_filename
     ]);
 
-    $bookingId = $db->lastInsertId();
-    $db->commit();
+$bookingId = $db->lastInsertId();
+$db->commit();
 
-    echo json_encode(['status'=>'success','message'=>'تم إنشاء الحجز','booking_id'=>$bookingId]);
-    exit;
+echo json_encode(['status'=>'success','message'=>'تم إنشاء الحجز','booking_id'=>$bookingId]);
+exit;
 
 } catch (Exception $e) {
     if ($db->inTransaction()) $db->rollBack();
