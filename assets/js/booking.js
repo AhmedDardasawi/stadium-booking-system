@@ -32,6 +32,7 @@ class BookingWizard {
         const bookingDateInput = document.getElementById('booking_date');
         bookingDateInput.addEventListener('change', () => {
             this.selectedDate = bookingDateInput.value;
+            this.displaySelectedDay(this.selectedDate);
             this.loadAvailableTimes(this.selectedDate);
         });
 
@@ -50,6 +51,10 @@ class BookingWizard {
             document.getElementById('selected_duration').value = this.duration;
             this.updateEndTime();
             this.updateEstimatedAmount();
+            // Auto-advance if all required fields are filled
+            if (this.selectedDate && this.selectedTime && this.duration) {
+                setTimeout(() => this.nextStep(), 500); // Small delay for UX
+            }
         });
 
         // Booking form submission
@@ -96,6 +101,27 @@ class BookingWizard {
             const endMinutes = totalMinutes % 60;
             const endTime = `${endHours.toString().padStart(2, '0')}:${endMinutes.toString().padStart(2, '0')}`;
             document.getElementById('calculated_end_time').value = endTime;
+            this.updateEndTimeDisplay();
+        }
+    }
+
+    displaySelectedDay(date) {
+        if (date) {
+            const dateObj = new Date(date);
+            const days = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+            const dayName = days[dateObj.getDay()];
+            document.getElementById('selected_day').textContent = `اليوم: ${dayName}`;
+        } else {
+            document.getElementById('selected_day').textContent = '';
+        }
+    }
+
+    updateEndTimeDisplay() {
+        if (this.selectedTime && this.duration) {
+            const endTime = document.getElementById('calculated_end_time').value;
+            document.getElementById('end_time_display').textContent = `وقت النهاية: ${endTime}`;
+        } else {
+            document.getElementById('end_time_display').textContent = '';
         }
     }
 
@@ -113,7 +139,11 @@ class BookingWizard {
             this.showStep(this.currentStep);
             this.updateProgress();
             this.updateRightPanel();
-            if (this.currentStep === 3) {
+            if (this.currentStep === 2) {
+                this.showSummary();
+                // Auto-advance to step 3 after showing summary
+                setTimeout(() => this.nextStep(), 2000); // 2 seconds delay
+            } else if (this.currentStep === 3) {
                 this.showSummary();
             }
         }
@@ -187,12 +217,13 @@ class BookingWizard {
         const confirmationSummaryEl = document.getElementById('booking-confirmation-summary');
         const sportName = this.selectedSport === 'football' ? 'كرة قدم' : 'بادل';
         const totalAmount = (this.stadium.price_per_hour * this.duration).toFixed(2);
+        const dayName = this.getDayName(this.selectedDate);
 
         const summaryHTML = `
             <div class="summary-card p-3 border rounded">
                 <h5>ملخص الحجز</h5>
                 <p><strong>نوع الرياضة:</strong> ${sportName}</p>
-                <p><strong>التاريخ:</strong> ${this.selectedDate}</p>
+                <p><strong>التاريخ:</strong> ${this.selectedDate} (${dayName})</p>
                 <p><strong>الوقت:</strong> ${this.selectedTime} - ${document.getElementById('calculated_end_time').value}</p>
                 <p><strong>المدة:</strong> ${this.duration} ساعة</p>
                 <p><strong>المبلغ الإجمالي:</strong> ${totalAmount} ر.ع</p>
@@ -206,6 +237,15 @@ class BookingWizard {
         if (confirmationSummaryEl) {
             confirmationSummaryEl.innerHTML = summaryHTML;
         }
+    }
+
+    getDayName(date) {
+        if (date) {
+            const dateObj = new Date(date);
+            const days = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+            return days[dateObj.getDay()];
+        }
+        return '';
     }
 
     updateRightPanel() {

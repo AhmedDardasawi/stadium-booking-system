@@ -118,8 +118,10 @@ $csrf_token = generateCsrfToken();
                             <h5 class="card-title mb-0">اختر التاريخ</h5>
                         </div>
                         <div class="card-body">
-                            <div id="calendar" class="text-center">
-                                <!-- سيتم ملؤه بالتقويم -->
+                            <div class="mb-3">
+                                <label for="booking_date" class="form-label">التاريخ</label>
+                                <input type="date" class="form-control" id="booking_date" min="<?php echo date('Y-m-d'); ?>" required>
+                                <div id="selected_day" class="mt-2 text-muted"></div>
                             </div>
                         </div>
                     </div>
@@ -127,12 +129,28 @@ $csrf_token = generateCsrfToken();
                     <!-- الأوقات المتاحة -->
                     <div class="card mb-4">
                         <div class="card-header">
-                            <h5 class="card-title mb-0">اختر الوقت</h5>
+                            <h5 class="card-title mb-0">اختر الوقت وعدد الساعات</h5>
                         </div>
                         <div class="card-body">
-                            <div id="time-slots" class="d-flex flex-wrap">
-                                <!-- سيتم ملؤه بالأوقات -->
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="start_time" class="form-label">وقت البداية</label>
+                                    <select class="form-select" id="start_time" required>
+                                        <option value="">اختر الوقت</option>
+                                    </select>
+                                    <div id="time-loading" class="d-none">جاري التحميل...</div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="duration" class="form-label">عدد الساعات</label>
+                                    <select class="form-select" id="duration" required>
+                                        <option value="1">1 ساعة</option>
+                                        <option value="2">2 ساعات</option>
+                                        <option value="3">3 ساعات</option>
+                                        <option value="4">4 ساعات</option>
+                                    </select>
+                                </div>
                             </div>
+                            <div id="end_time_display" class="mt-2 text-muted"></div>
                         </div>
                     </div>
 
@@ -255,7 +273,7 @@ $csrf_token = generateCsrfToken();
         
         // تهيئة نظام الحجز
         document.addEventListener('DOMContentLoaded', function() {
-            initBookingSystem(stadiumData);
+            initBookingWizard(stadiumData);
         });
     </script>
 </body>

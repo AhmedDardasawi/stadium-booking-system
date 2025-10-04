@@ -170,10 +170,10 @@ try {
 
     // إدراج الحجز
     $userId = $auth->getUserId();
-    $ins = $db->prepare("INSERT INTO bookings 
-        (user_id, stadium_id, sport_type, booking_date, booking_date_hijri, start_time, end_time, duration, total_amount, status, payment_method, payment_status, customer_notes, created_at, updated_at)
+    $ins = $db->prepare("INSERT INTO bookings
+        (user_id, stadium_id, sport_type, booking_date, booking_date_hijri, start_time, end_time, duration, total_amount, status, payment_method, payment_status, customer_notes, payment_proof, created_at, updated_at)
         VALUES
-        (:user_id, :stadium_id, :sport_type, :booking_date, :booking_date_hijri, :start_time, :end_time, :duration, :total_amount, :status, :payment_method, :payment_status, :customer_notes, NOW(), NOW())");
+        (:user_id, :stadium_id, :sport_type, :booking_date, :booking_date_hijri, :start_time, :end_time, :duration, :total_amount, :status, :payment_method, :payment_status, :customer_notes, :payment_proof, NOW(), NOW())");
 
     $ins->execute([
         ':user_id'=>$userId,
